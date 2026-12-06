@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "wegame.com",
+        "wegame.com.cn",
+        "wegameplus.com",
+        "gcloudsvcs.com",
+        "gcloudsdk.com",
+        "anticheatexpert.com",
+        "qq.com",
+        "tencent.com",
+        "qcloud.com",
+        "gtimg.com",
+        "dnspod.com",
+        "easytier.cn",
+        "msftconnecttest.com",
+        "msftncsi.com",
+        "windowsupdate.com",
+        "exa.ai",
+        "firecrawl.dev",
+        "hdslb.com",
+        "bilivideo.com",
+        "biliapi.com",
+        "biliapi.net",
+        "b23.tv",
+        "biligame.com"
+      ]
+    }
+  ]
+}

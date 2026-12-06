@@ -1,0 +1,25 @@
+# Extra domestic/direct domains (games, MCP CN-reachable endpoints, Bilibili CDNs).
+payload:
+  - DOMAIN-SUFFIX,wegame.com
+  - DOMAIN-SUFFIX,wegame.com.cn
+  - DOMAIN-SUFFIX,wegameplus.com
+  - DOMAIN-SUFFIX,gcloudsvcs.com
+  - DOMAIN-SUFFIX,gcloudsdk.com
+  - DOMAIN-SUFFIX,anticheatexpert.com
+  - DOMAIN-SUFFIX,qq.com
+  - DOMAIN-SUFFIX,tencent.com
+  - DOMAIN-SUFFIX,qcloud.com
+  - DOMAIN-SUFFIX,gtimg.com
+  - DOMAIN-SUFFIX,dnspod.com
+  - DOMAIN-SUFFIX,easytier.cn
+  - DOMAIN-SUFFIX,msftconnecttest.com
+  - DOMAIN-SUFFIX,msftncsi.com
+  - DOMAIN-SUFFIX,windowsupdate.com
+  - DOMAIN-SUFFIX,exa.ai
+  - DOMAIN-SUFFIX,firecrawl.dev
+  - DOMAIN-SUFFIX,hdslb.com
+  - DOMAIN-SUFFIX,bilivideo.com
+  - DOMAIN-SUFFIX,biliapi.com
+  - DOMAIN-SUFFIX,biliapi.net
+  - DOMAIN-SUFFIX,b23.tv
+  - DOMAIN-SUFFIX,biligame.com
