@@ -14,6 +14,7 @@ SINGBOX_DIR.mkdir(exist_ok=True)
 MAPPING = [
     ("ai_fixed_ip", "ai-fixed-ip"),
     ("direct_extra", "direct-extra"),
+    ("fast_dl", "fast-dl"),
 ]
 
 for key, slug in MAPPING:

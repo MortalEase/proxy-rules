@@ -102,15 +102,35 @@
       "easytier.cn",
       "msftconnecttest.com",
       "msftncsi.com",
+      "windows.com",
       "windowsupdate.com",
+      "microsoft.com",
+      "live.com",
+      "officeapps.live.com",
+      "xboxlive.com",
+      "msn.com",
       "exa.ai",
       "firecrawl.dev",
+      "api.tangguo.xin",
+      "open.bigmodel.cn",
+      "api.deepseek.com",
+      "liltpupu.top",
       "hdslb.com",
       "bilivideo.com",
       "biliapi.com",
       "biliapi.net",
       "b23.tv",
       "biligame.com"
+    ],
+    "ip_cidr": []
+  },
+  "fast_dl": {
+    "description": "High-bandwidth model/CDN download domains accelerated via Aliyun internal relay (fallback to direct).",
+    "domain": [],
+    "domain_suffix": [
+      "hf-mirror.com",
+      "hf.co",
+      "modelscope.cn"
     ],
     "ip_cidr": []
   }

@@ -1,0 +1,5 @@
+# High-bandwidth model/CDN download domains accelerated via Aliyun internal relay (fallback to direct).
+payload:
+  - DOMAIN-SUFFIX,hf-mirror.com
+  - DOMAIN-SUFFIX,hf.co
+  - DOMAIN-SUFFIX,modelscope.cn
