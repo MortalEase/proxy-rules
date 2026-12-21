@@ -25,7 +25,7 @@ payload:
   - DOMAIN-SUFFIX,firecrawl.dev
   - DOMAIN-SUFFIX,api.tangguo.xin
   - DOMAIN-SUFFIX,open.bigmodel.cn
-  - DOMAIN-SUFFIX,api.deepseek.com
+  - DOMAIN-SUFFIX,deepseek.com
   - DOMAIN-SUFFIX,liltpupu.top
   - DOMAIN-SUFFIX,shuita.xyz
   - DOMAIN-SUFFIX,hdslb.com
