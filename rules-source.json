@@ -13,7 +13,9 @@
       "ocsp2.apple.com",
       "valid.apple.com",
       "setup.icloud.com",
-      "appleid.cdn-apple.com"
+      "appleid.cdn-apple.com",
+      "pay.apple.com",
+      "apple-pay-gateway.apple.com"
     ],
     "domain_suffix": [
       "chatgpt.com",
@@ -77,7 +79,10 @@
       "googleapis.cn",
       "itunes.apple.com",
       "apps.apple.com",
-      "music.apple.com"
+      "music.apple.com",
+      "link.com",
+      "stripe.com",
+      "stripe.network"
     ],
     "ip_cidr": [
       "1.1.1.1/32",

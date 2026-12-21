@@ -12,6 +12,8 @@ payload:
   - DOMAIN,valid.apple.com
   - DOMAIN,setup.icloud.com
   - DOMAIN,appleid.cdn-apple.com
+  - DOMAIN,pay.apple.com
+  - DOMAIN,apple-pay-gateway.apple.com
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,chat.com
   - DOMAIN-SUFFIX,openai.com
@@ -74,5 +76,8 @@ payload:
   - DOMAIN-SUFFIX,itunes.apple.com
   - DOMAIN-SUFFIX,apps.apple.com
   - DOMAIN-SUFFIX,music.apple.com
+  - DOMAIN-SUFFIX,link.com
+  - DOMAIN-SUFFIX,stripe.com
+  - DOMAIN-SUFFIX,stripe.network
   - IP-CIDR,1.1.1.1/32,no-resolve
   - IP-CIDR,1.0.0.1/32,no-resolve
